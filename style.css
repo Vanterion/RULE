@@ -41,7 +41,7 @@ main { width: min(100% - 48px, 1160px); margin: 0 auto; }
 .eyebrow { display: flex; align-items: center; gap: 12px; color: var(--accent); font-size: 10px; letter-spacing: .16em; }
 .eyebrow-line { width: 34px; height: 1px; background: var(--accent); }
 .hero h1 { margin: 24px 0 20px; font-size: clamp(58px, 10vw, 112px); font-weight: 560; letter-spacing: -.08em; line-height: .94; }
-.gradient-text { color: var(--accent); background: none; -webkit-text-fill-color: currentColor; }
+.accent-text { color: var(--accent); background: none; -webkit-text-fill-color: currentColor; }
 .hero-description { max-width: 580px; margin: 0; color: #b6bbb0; font-size: 15px; line-height: 1.9; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 16px; min-height: 46px; padding: 11px 16px; border: 1px solid #59614b; font-size: 12px; font-weight: 650; transition: border-color .16s ease, background-color .16s ease, color .16s ease; }
